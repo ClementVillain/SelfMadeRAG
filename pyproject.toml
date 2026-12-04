@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
     "fastapi[standard]>=0.165.1",
+    "pymupdf>=2.2",
     "uvicorn>=0.55.0",
 ]
 

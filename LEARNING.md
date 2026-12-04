@@ -8,7 +8,7 @@
 - [x] FastAPI avec `/health`
 - [x] Un test `pytest` qui passe
 - [x] Ollama avec `nomic-embed-text` et un modèle de génération
-- [ ] Dépôt public sur GitHub
+- [x] Dépôt public sur GitHub
 
 ### À venir
 - [ ] Ingestion (≈ 10 déc.)
