@@ -2,6 +2,7 @@ import pymupdf
 from pathlib import Path 
 
 
+
 def extract_page(pdf_path: Path) -> list[dict]:
     doc = pymupdf.open(pdf_path)
     Pages = []
@@ -11,8 +12,14 @@ def extract_page(pdf_path: Path) -> list[dict]:
     doc.close()
     return(Pages)
 
+def extract_corpus(folder):
+    folder_path = Path(folder)
+    Documents_ingested = []
+    for file in sorted(folder_path.glob("*.pdf")):
+        Documents_ingested.extend(extract_page(file))
+    return(Documents_ingested)
+
 if __name__ == "__main__":
-    first_pdf = next(Path("data").glob("*.pdf"))   # first PDF found
-    pages = extract_page(first_pdf)
-    print(len(pages))
-    print(pages[0])
+    pages = extract_corpus("data")
+    print(pages)
+ 
